@@ -1,14 +1,16 @@
 {
   "name": "@trionesdev/lucide-taro-react",
-  "version": "0.0.1-beta.2",
+  "version": "0.0.1-beta.3",
   "description": "",
-  "module": "dist/esm/index.js",
-  "types": "dist/esm/index.d.ts",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
   "scripts": {
     "dev": "father dev",
     "build": "father build",
     "build:deps": "father prebundle",
-    "prepublishOnly": "father doctor && npm run build"
+    "prepublishOnly": "father doctor && npm run build",
+    "version:beta": "npm version prerelease --preid beta",
+    "release": "npm publish --tag latest --registry=https://registry.npmjs.org/"
   },
   "keywords": [],
   "authors": [
