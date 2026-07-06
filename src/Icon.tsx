@@ -1,4 +1,4 @@
-import "./style/global.scss"
+import "./style/lucide.scss"
 import React, {FC} from "react";
 import classNames from "classnames";
 
