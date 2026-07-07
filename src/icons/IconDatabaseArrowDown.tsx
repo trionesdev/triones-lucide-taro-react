@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconDatabaseArrowDown: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-database-arrow-down`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-database-arrow-down`,className])} style={style}/>
     }
   

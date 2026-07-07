@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconTextAlignCenter: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-text-align-center`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-text-align-center`,className])} style={style}/>
     }
   

@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconChartBarBig: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-chart-bar-big`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-chart-bar-big`,className])} style={style}/>
     }
   

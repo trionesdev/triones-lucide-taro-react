@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconSortAsc: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-sort-asc`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-sort-asc`,className])} style={style}/>
     }
   

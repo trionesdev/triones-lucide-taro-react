@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconFlaskConical: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-flask-conical`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-flask-conical`,className])} style={style}/>
     }
   

@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconFolderGit: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-folder-git`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-folder-git`,className])} style={style}/>
     }
   

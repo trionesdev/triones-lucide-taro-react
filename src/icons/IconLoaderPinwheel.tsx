@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconLoaderPinwheel: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-loader-pinwheel`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-loader-pinwheel`,className])} style={style}/>
     }
   

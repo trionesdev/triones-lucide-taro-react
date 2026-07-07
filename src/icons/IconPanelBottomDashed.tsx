@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconPanelBottomDashed: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-panel-bottom-dashed`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-panel-bottom-dashed`,className])} style={style}/>
     }
   

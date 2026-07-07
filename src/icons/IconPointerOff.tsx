@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconPointerOff: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-pointer-off`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-pointer-off`,className])} style={style}/>
     }
   

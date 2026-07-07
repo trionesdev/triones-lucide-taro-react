@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconDecimalsArrowLeft: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-decimals-arrow-left`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-decimals-arrow-left`,className])} style={style}/>
     }
   

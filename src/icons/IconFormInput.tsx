@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconFormInput: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-form-input`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-form-input`,className])} style={style}/>
     }
   

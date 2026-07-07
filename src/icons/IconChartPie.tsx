@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconChartPie: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-chart-pie`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-chart-pie`,className])} style={style}/>
     }
   

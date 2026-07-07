@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconLayoutTemplate: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-layout-template`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-layout-template`,className])} style={style}/>
     }
   

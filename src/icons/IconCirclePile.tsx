@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconCirclePile: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-circle-pile`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-circle-pile`,className])} style={style}/>
     }
   

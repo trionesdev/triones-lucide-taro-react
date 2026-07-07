@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconTouchpadOff: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-touchpad-off`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-touchpad-off`,className])} style={style}/>
     }
   

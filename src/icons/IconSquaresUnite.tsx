@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconSquaresUnite: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-squares-unite`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-squares-unite`,className])} style={style}/>
     }
   

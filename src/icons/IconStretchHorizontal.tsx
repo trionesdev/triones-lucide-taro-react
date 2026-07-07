@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconStretchHorizontal: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-stretch-horizontal`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-stretch-horizontal`,className])} style={style}/>
     }
   

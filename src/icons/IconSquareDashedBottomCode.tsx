@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconSquareDashedBottomCode: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-square-dashed-bottom-code`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-square-dashed-bottom-code`,className])} style={style}/>
     }
   

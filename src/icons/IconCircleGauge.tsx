@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconCircleGauge: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-circle-gauge`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-circle-gauge`,className])} style={style}/>
     }
   

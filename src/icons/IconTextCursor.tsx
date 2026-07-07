@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconTextCursor: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-text-cursor`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-text-cursor`,className])} style={style}/>
     }
   

@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconSeparatorHorizontal: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-separator-horizontal`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-separator-horizontal`,className])} style={style}/>
     }
   

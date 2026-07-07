@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconUndoDot: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-undo-dot`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-undo-dot`,className])} style={style}/>
     }
   

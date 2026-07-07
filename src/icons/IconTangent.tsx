@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconTangent: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-tangent`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-tangent`,className])} style={style}/>
     }
   

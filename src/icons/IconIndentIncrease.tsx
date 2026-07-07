@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconIndentIncrease: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-indent-increase`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-indent-increase`,className])} style={style}/>
     }
   

@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconRecycle: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-recycle`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-recycle`,className])} style={style}/>
     }
   

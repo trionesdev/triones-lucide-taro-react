@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconPercentSquare: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-percent-square`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-percent-square`,className])} style={style}/>
     }
   

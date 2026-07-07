@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconMousePointerSquareDashed: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-mouse-pointer-square-dashed`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-mouse-pointer-square-dashed`,className])} style={style}/>
     }
   

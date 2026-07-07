@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconMessageSquareQuote: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-message-square-quote`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-message-square-quote`,className])} style={style}/>
     }
   

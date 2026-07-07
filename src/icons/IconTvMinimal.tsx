@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconTvMinimal: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-tv-minimal`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-tv-minimal`,className])} style={style}/>
     }
   

@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconArrowUpFromLine: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-arrow-up-from-line`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-arrow-up-from-line`,className])} style={style}/>
     }
   

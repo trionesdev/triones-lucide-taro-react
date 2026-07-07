@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconSplinePointer: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-spline-pointer`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-spline-pointer`,className])} style={style}/>
     }
   

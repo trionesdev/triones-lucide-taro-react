@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconPanelTopClose: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-panel-top-close`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-panel-top-close`,className])} style={style}/>
     }
   

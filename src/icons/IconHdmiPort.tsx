@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconHdmiPort: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-hdmi-port`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-hdmi-port`,className])} style={style}/>
     }
   

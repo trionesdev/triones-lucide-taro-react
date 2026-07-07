@@ -20,7 +20,7 @@ function createComponent(item: any, key: string) {
     import classNames from "classnames";
     
     export const ${componentName}: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([\`${item.prefix}-${item.className}\`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([\`${item.className}\`,className])} style={style}/>
     }
   `
     fs.mkdirSync(`./src/icons`, {recursive: true});

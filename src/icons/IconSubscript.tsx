@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconSubscript: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-subscript`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-subscript`,className])} style={style}/>
     }
   

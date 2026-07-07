@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconFileChartLine: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-file-chart-line`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-file-chart-line`,className])} style={style}/>
     }
   

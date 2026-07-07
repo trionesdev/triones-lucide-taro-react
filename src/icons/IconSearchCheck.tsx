@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconSearchCheck: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-search-check`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-search-check`,className])} style={style}/>
     }
   

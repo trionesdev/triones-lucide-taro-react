@@ -3,6 +3,6 @@ import {Icon, IconClsPrefix, IconProps} from "../Icon";
     import classNames from "classnames";
     
     export const IconTextSelect: FC<IconProps> = ({className, style,...rest}) => {
-      return <Icon {...rest} className={classNames([`icon-icon-text-select`,className])} style={style}/>
+      return <Icon {...rest} className={classNames([`icon-text-select`,className])} style={style}/>
     }
   
